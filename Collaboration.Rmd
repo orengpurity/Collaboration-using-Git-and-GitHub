@@ -1,0 +1,117 @@
+---
+title: "R Notebook"
+output: html_notebook
+---
+
+# Introduction to Git and GitHub
+
+-   Git is a versioning software that powers GitHub's special tools.
+
+-   GitHub is a cloud-based file storage service with special built-in tools for collaborative coding. It's a website specifically designed to facilitate collaboratively creating programming code.
+
+-   Using Git and GitHub helps in data and/or coding:
+
+    1.  **Versions/versioning;** it's a way of managing and or creating different versions of the same document
+
+    2.  **Preservation;** the ability to preserve all my codes and related project files in the cloud
+
+    3.  **Reproducibility;** it provides a platform where others can easily download my data (when i make it available), computer code, and documentation needed to recreate my research results
+
+    4.  **Collaborations;** Repository is a folder that holds all of the files related to my project. I can share with or collaborate the repositories with other scientists — including collaboration with my future self.
+
+-   GitKraken is another tool that makes it easier to use Git and GitHub
+
+# How to use Git, GitHub and GitKraken
+
+### Git
+
+-   It can be used locally in my computer by installing without GitHub
+
+-   It's a software does not have a [graphical user interface](https://en.wikipedia.org/wiki/Graphical_user_interface) (GUI) but I can interact with it via the computer's terminal
+
+### GitHub
+
+-   It can be used virtually and even do some coding without installing Git
+
+-   It's accessed at <https://github.com/> by creating and account
+
+-   Projects created are saved in GitHub Cloud or servers
+
+### GitKraken
+
+-   It's an interface for Git and helps interact with it like R and R studio relationship.
+
+-   It's an application that makes it easy to use Git in working with data.
+
+-   Git is the language and GitKraken is the application that makes it easier to use git to track versions of project files.
+
+-   it requires a sign up account at <https://www.gitkraken.com/>
+
+### Creating and managing repositories in GitHub
+
+-   Creating **repository names**;
+
+    -   use short and memorable names
+
+    -   has to be unique to the account
+
+    -   can only have letters, numbers and dashes, underscores (best) and dots/periods
+
+-   **Description;** it describes or defines or explains the content of the repository name. It's also optional but good practice for other collaborators and future me.
+
+-   **Public/Private**: choose to make our repositories public or private. It's recommended to make it public since its easier for others to locate my work and potentially collaborate with me.
+
+-   **Add a README file**: it's a markdown file that is automatically added to repository’s homepage. It's used to give others more information about my project, what my repository does, how to use the files in my repository, and/or how to contribute. It can include tables, figured, images, links, and other media.
+
+-   **Add .gitignore**: it's as a list of files we are telling GitHub to ignore (i.e., not to track) and shares alot with versioning of files. It's optional depending on the project at hand.
+
+-   **Licence;** it's a statement that tells others what they can and can't do with your source code, so it's important to make an informed decision. It's optional depending on the security and sensitivity of the data.
+
+-   **Commit** button; takes a snapshot of the file created or it saving the current version. It's saving changes and it's done manually.
+
+-   **Version history;** views the version history (also called the commit history) of my repository.
+
+-   **“Initial commit” name;** is used by convention in the GitHub community to refer to the first commit in the repository. In GitHub, every commit is assigned a unique ID, which is also called an “SHA” or “hash”. The commit ID is a string of 40 characters that can be used to refer to a specific commit. For instance, an ID of `274519` displayed on the middle button is the first 7 characters of a commit’s ID.
+
+-   **Comment on this commit** box; allows further explanations on the changes/edits made on the repository files. It can format the text, add bullets, add links, and even add clickable checkboxes. Clicking the green `Comment on this commit` button adds the comment to the commit details page.
+
+#### Cloning a repository into my computer
+
+-   It's copy pasting my GitHub files from the cloud/server into my local computer
+
+-   Cloning purpose is to;
+
+    1.  Create a copy of my repository, and all of the files and folders in it, on my computer.
+
+    2.  Create a connection between my computer and the GitHub cloud that allows me to pass files back and forth.
+
+-   Cloning process is done by GitKraken from a GitHub account. It's visible in the local computer's folder and inside GitKraken app.
+
+-   Working on GitKraken saves all the changes locally until I also commit/push/sync/share them to the GitHub copy
+
+#### Adding an R project to my Git and GitKraken repository and committing
+
+-   It starts by creating a new r project in R and chose the Existing project option then navigate to the git repository directory.
+-   Always include the .DS_Store in the .gitignore file
+-   After editing, "stage all changes" saves any edits
+-   The "Commit Message" is a description of the edits made
+-   After making a commit, the first version of the file becomes the parent commit (old/past) and all other future commits that follow (including the first one) becomes child commits (new/present); that when they be come many can be also merged.
+
+#### **Committing data sets in GitKraken and GitHub;**
+
+-   it's safer not to push data from local repository (Gitkraken) to remote repository (GitHub) due to privacy of data
+
+-   Pushing the data set while committing is restricted by instructing git and GitHub to ignore the data set at the .gitignore file. Once ignored, it won't ever be pushed to GitHub space.
+
+-   Ignoring the data can be done by either instructing .gitignore to ignore the whole folder name with all the data e.g., data/ or specify the name of the data saved in the data file e.g., snakes_data/. saving the changes will always be prompted by "stage all changes" icon/button.
+
+#### Forking, pulling and pushing
+
+-   It's copying a repository from a collaborator's GitHub account to my GitHub account. It's done by clicking the "fork" button and then "create fork" from the collaborator's GitHub's account at the repository's location link.
+-   It's possible to clone a repository from the cloud accounts (GitHub severs) but one cannot push or pull any changes to them or from them unless granted permission to.
+-   In cases of any changes between collaborators, the changes are first created by clicking the "create pull request" button and can be pulled from the "contribute" button then by clicking "open pull request". After pulling the changes, they can be effected by clicking the "merge pull request" button and confirmed by the "confirm merge" button.
+-   Pull requests are sent at the branch level and will not automatically make changes to my repository unless i accept them.
+-   Rejecting a pull request is done by clicking the "close pull request" button and will not make any changes.
+-   The "Fetch upstream" button followed by the "fetch and merge" button harmonizes the series of changes made in the collaboration process.
+
+The End.
